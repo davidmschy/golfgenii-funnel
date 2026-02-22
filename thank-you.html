@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Application Received | Genii AI</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { 
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif; 
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        
+        .thank-you-container {
+            background: white;
+            max-width: 700px;
+            padding: 60px 50px;
+            border-radius: 16px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+        }
+        
+        .checkmark {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 30px;
+            background: #48bb78;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            animation: scaleIn 0.5s ease-out;
+        }
+        
+        .checkmark::after {
+            content: "✓";
+            color: white;
+            font-size: 50px;
+            font-weight: bold;
+        }
+        
+        @keyframes scaleIn {
+            0% { transform: scale(0); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+        
+        h1 {
+            color: #2d3748;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            line-height: 1.6;
+        }
+        
+        .next-steps {
+            background: #f7fafc;
+            padding: 30px;
+            border-radius: 12px;
+            margin: 40px 0;
+            text-align: left;
+        }
+        
+        .next-steps h2 {
+            color: #2d3748;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+        
+        .step {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .step-number {
+            background: #667eea;
+            color: white;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            flex-shrink: 0;
+            margin-right: 15px;
+        }
+        
+        .step-content {
+            flex: 1;
+        }
+        
+        .step-content h3 {
+            color: #2d3748;
+            font-size: 1.1rem;
+            margin-bottom: 5px;
+        }
+        
+        .step-content p {
+            color: #666;
+            line-height: 1.5;
+        }
+        
+        .cta-section {
+            margin-top: 40px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: #667eea;
+            color: white;
+            padding: 16px 40px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 1.1rem;
+            transition: all 0.3s;
+            margin: 10px;
+        }
+        
+        .cta-button:hover {
+            background: #5568d3;
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(102, 126, 234, 0.4);
+        }
+        
+        .cta-button.secondary {
+            background: white;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+        
+        .cta-button.secondary:hover {
+            background: #f7fafc;
+        }
+        
+        .contact-info {
+            margin-top: 40px;
+            padding-top: 40px;
+            border-top: 1px solid #e2e8f0;
+            color: #666;
+        }
+        
+        .contact-info a {
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .social-proof {
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .stat {
+            display: inline-block;
+            margin: 0 20px;
+            padding: 20px;
+        }
+        
+        .stat-number {
+            font-size: 2rem;
+            font-weight: bold;
+            color: #667eea;
+        }
+        
+        .stat-label {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="thank-you-container">
+        <div class="checkmark"></div>
+        
+        <h1>Application Received!</h1>
+        <p class="subtitle">
+            Thank you for your interest in transforming your business with AI agents. 
+            We've received your application and will review it carefully.
+        </p>
+        
+        <div class="next-steps">
+            <h2>What Happens Next?</h2>
+            
+            <div class="step">
+                <div class="step-number">1</div>
+                <div class="step-content">
+                    <h3>Confirmation Email (Within 5 minutes)</h3>
+                    <p>Check your inbox for a confirmation email with your application details and our direct contact information.</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">2</div>
+                <div class="step-content">
+                    <h3>Application Review (Within 24 hours)</h3>
+                    <p>Our team will review your business challenge and budget to prepare a customized consultation agenda.</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">3</div>
+                <div class="step-content">
+                    <h3>Schedule Your Session (1-2 business days)</h3>
+                    <p>We'll reach out via email or phone to schedule your 30-minute strategy session at a time that works for you.</p>
+                </div>
+            </div>
+            
+            <div class="step">
+                <div class="step-number">4</div>
+                <div class="step-content">
+                    <h3>Strategy Session</h3>
+                    <p>During the call, we'll analyze your workflows and show you exactly how AI agents can solve your specific challenges and deliver ROI.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div class="social-proof">
+            <div class="stat">
+                <div class="stat-number">24hr</div>
+                <div class="stat-label">Response Time</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">95%</div>
+                <div class="stat-label">Client Satisfaction</div>
+            </div>
+            <div class="stat">
+                <div class="stat-number">$2M+</div>
+                <div class="stat-label">Savings Delivered</div>
+            </div>
+        </div>
+        
+        <div class="cta-section">
+            <p style="color: #666; margin-bottom: 20px;">While you wait, explore more about our services:</p>
+            <a href="https://geniinow.com" class="cta-button secondary">Visit Our Website</a>
+            <a href="https://geniinow.com/case-studies" class="cta-button secondary">Read Case Studies</a>
+        </div>
+        
+        <div class="contact-info">
+            <p><strong>Have questions? Contact us directly:</strong></p>
+            <p>Email: <a href="mailto:david@geniinow.com">david@geniinow.com</a></p>
+            <p>We're here to help!</p>
+        </div>
+    </div>
+</body>
+</html>
